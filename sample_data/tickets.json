@@ -1,0 +1,17 @@
+[
+  {
+    "ticket_id": "T-001",
+    "property_id": "PROP-100",
+    "tenant_message": "Kitchen sink is leaking and water is pooling on the floor."
+  },
+  {
+    "ticket_id": "T-002",
+    "property_id": "PROP-101",
+    "tenant_message": "Power outlets in bedroom are not working."
+  },
+  {
+    "ticket_id": "T-003",
+    "property_id": "PROP-102",
+    "tenant_message": "Possible gas leak smell near stove."
+  }
+]
